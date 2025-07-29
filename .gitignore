@@ -393,5 +393,6 @@ FodyWeavers.xsd
 desktop.ini
 
 .codegpt
+.qodo
 .env.*
 !.env.sample
